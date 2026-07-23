@@ -1,0 +1,30 @@
+@model ClaseEF.Models.Paciente
+@{
+    ViewData["Title"] = "Detalle paciente";
+}
+
+<div class="form-card p-4">
+    <h1 class="h3">Detalle de paciente</h1>
+    <dl class="row mb-0">
+        <dt class="col-sm-3">Id</dt>
+        <dd class="col-sm-9">@Model.Id</dd>
+        <dt class="col-sm-3">Nombre completo</dt>
+        <dd class="col-sm-9">@Model.Nombre</dd>
+        <dt class="col-sm-3">Identificación</dt>
+        <dd class="col-sm-9">@Model.Identificacion</dd>
+        <dt class="col-sm-3">Teléfono</dt>
+        <dd class="col-sm-9">@Model.Telefono</dd>
+        <dt class="col-sm-3">Correo</dt>
+        <dd class="col-sm-9">@Model.Correo</dd>
+        <dt class="col-sm-3">Fecha de nacimiento</dt>
+        <dd class="col-sm-9">@Model.FechaNacimiento.ToString("d")</dd>
+        <dt class="col-sm-3">Dirección</dt>
+        <dd class="col-sm-9">@Model.Direccion</dd>
+        <dt class="col-sm-3">Fecha de registro</dt>
+        <dd class="col-sm-9">@Model.FechaDeRegistro.ToString("f")</dd>
+    </dl>
+    <div class="mt-3 d-flex gap-2">
+        <a class="btn btn-primary" asp-action="Edit" asp-route-id="@Model.Id">Editar</a>
+        <a class="btn btn-outline-secondary" asp-action="Index">Volver</a>
+    </div>
+</div>

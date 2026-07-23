@@ -1,0 +1,35 @@
+@model ClaseEF.ViewModels.PacienteFormViewModel
+
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+<div class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="Paciente.Nombre" class="form-label"></label>
+        <input asp-for="Paciente.Nombre" class="form-control" />
+        <span asp-validation-for="Paciente.Nombre" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Paciente.Identificacion" class="form-label"></label>
+        <input asp-for="Paciente.Identificacion" class="form-control" />
+        <span asp-validation-for="Paciente.Identificacion" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Paciente.Telefono" class="form-label"></label>
+        <input asp-for="Paciente.Telefono" class="form-control" />
+        <span asp-validation-for="Paciente.Telefono" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Paciente.Correo" class="form-label"></label>
+        <input asp-for="Paciente.Correo" class="form-control" type="email" />
+        <span asp-validation-for="Paciente.Correo" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Paciente.FechaNacimiento" class="form-label"></label>
+        <input asp-for="Paciente.FechaNacimiento" class="form-control" type="date" />
+        <span asp-validation-for="Paciente.FechaNacimiento" class="text-danger"></span>
+    </div>
+    <div class="col-12">
+        <label asp-for="Paciente.Direccion" class="form-label"></label>
+        <input asp-for="Paciente.Direccion" class="form-control" />
+        <span asp-validation-for="Paciente.Direccion" class="text-danger"></span>
+    </div>
+</div>

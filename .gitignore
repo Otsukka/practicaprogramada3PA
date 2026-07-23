@@ -1,0 +1,16 @@
+# Build outputs
+[Db]in/
+[Oo]bj/
+
+# IDE/Editor specific
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local logs
+*.log
+run.err.log
+run.out.log

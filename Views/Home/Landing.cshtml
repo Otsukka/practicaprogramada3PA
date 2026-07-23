@@ -1,0 +1,16 @@
+@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<div class="hero-panel p-4 p-lg-5 mb-4 text-center">
+    <span class="badge bg-light text-primary mb-3">CASO_PRACTICO_MEDICO</span>
+    <h1 class="display-6 fw-bold">ClaseEF</h1>
+    <p class="lead mb-4">
+        Sistema de citas medicas. Inicia sesion como administrador para gestionar los catalogos,
+        o registrate como cliente para agendar y consultar tus propias citas.
+    </p>
+    <div class="d-flex justify-content-center gap-2">
+        <a class="btn btn-primary" asp-controller="Account" asp-action="Login">Iniciar sesion</a>
+        <a class="btn btn-outline-primary" asp-controller="Account" asp-action="Register">Crear cuenta de cliente</a>
+    </div>
+</div>

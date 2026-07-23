@@ -1,0 +1,26 @@
+@model ClaseEF.Models.Paciente
+@{
+    ViewData["Title"] = "Eliminar paciente";
+}
+
+<div class="form-card p-4">
+    <h1 class="h3 text-danger">Eliminar paciente</h1>
+    <p class="text-muted">¿Está seguro de que desea eliminar este paciente? Esta acción no se puede deshacer.</p>
+    <dl class="row">
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Nombre</dd>
+        <dt class="col-sm-3">Identificación</dt>
+        <dd class="col-sm-9">@Model.Identificacion</dd>
+        <dt class="col-sm-3">Correo</dt>
+        <dd class="col-sm-9">@Model.Correo</dd>
+        <dt class="col-sm-3">Fecha de registro</dt>
+        <dd class="col-sm-9">@Model.FechaDeRegistro.ToString("f")</dd>
+    </dl>
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-danger">Eliminar</button>
+            <a class="btn btn-outline-secondary" asp-action="Index">Cancelar</a>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,58 @@
+@model ClaseEF.ViewModels.CitaFormViewModel
+
+<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+@if (!Model.Servicios.Any())
+{
+    <div class="alert alert-warning">
+        No hay servicios disponibles. Primero crea un servicio para poder registrar citas.
+    </div>
+}
+<div class="row g-3">
+    <div class="col-md-6">
+        <label asp-for="Cita.NombreDeLaPersona" class="form-label"></label>
+        <input asp-for="Cita.NombreDeLaPersona" class="form-control" />
+        <span asp-validation-for="Cita.NombreDeLaPersona" class="text-danger"></span>
+    </div>
+    <div class="col-md-6">
+        <label asp-for="Cita.Identificacion" class="form-label"></label>
+        <input asp-for="Cita.Identificacion" class="form-control" />
+        <span asp-validation-for="Cita.Identificacion" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.Telefono" class="form-label"></label>
+        <input asp-for="Cita.Telefono" class="form-control" />
+        <span asp-validation-for="Cita.Telefono" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.Correo" class="form-label"></label>
+        <input asp-for="Cita.Correo" class="form-control" />
+        <span asp-validation-for="Cita.Correo" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.FechaNacimiento" class="form-label"></label>
+        <input asp-for="Cita.FechaNacimiento" class="form-control" type="date" />
+        <span asp-validation-for="Cita.FechaNacimiento" class="text-danger"></span>
+    </div>
+    <div class="col-12">
+        <label asp-for="Cita.Direccion" class="form-label"></label>
+        <input asp-for="Cita.Direccion" class="form-control" />
+        <span asp-validation-for="Cita.Direccion" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.MontoTotal" class="form-label"></label>
+        <input asp-for="Cita.MontoTotal" class="form-control" />
+        <span asp-validation-for="Cita.MontoTotal" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.FechaDeLaCita" class="form-label"></label>
+        <input asp-for="Cita.FechaDeLaCita" class="form-control" type="datetime-local" />
+        <span asp-validation-for="Cita.FechaDeLaCita" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <label asp-for="Cita.IdServicio" class="form-label"></label>
+        <select asp-for="Cita.IdServicio" asp-items="Model.Servicios" class="form-select">
+            <option value="">Selecciona un servicio</option>
+        </select>
+        <span asp-validation-for="Cita.IdServicio" class="text-danger"></span>
+    </div>
+</div>
